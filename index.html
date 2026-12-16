@@ -892,6 +892,19 @@ const MAG_DESC={
 'Teia':['Conjuração','1 ação','18 m','Concentração, 1 hora','Teias grudentas num cubo de 6 m: criaturas ficam contidas (Destreza resiste).']
 };
 
+// ===== GENASI (Elemental Evil Player's Companion) =====
+RACAS.genasi={nome:'Genasi',asi:{CON:2},v:9,idiomas:['Comum','Primordial'],
+ traits:[['Herança Elemental','Descendente de gênios e mortais: aparência marcada pelo seu elemento (pele, cabelo e olhos). Magias raciais usam Constituição (CD = 8 + proficiência + mod. de Con) e voltam após um descanso longo.']],
+ subs:{
+  ar:{nome:'Genasi do Ar',asi:{DES:1},hab:'CON',magias:{2:['Levitação']},traits:[['Fôlego Infinito','Pode prender a respiração indefinidamente enquanto não estiver incapacitado.'],['Misturar-se ao Vento','Conjura Levitação 1 vez por descanso longo, sem componentes materiais (Constituição).']]},
+  terra:{nome:'Genasi da Terra',asi:{FOR:1},hab:'CON',magias:{2:['Passos sem Pegadas']},traits:[['Caminhar na Terra','Atravessa terreno difícil de terra ou pedra sem gastar deslocamento extra.'],['Fundir-se à Pedra','Conjura Passos sem Pegadas 1 vez por descanso longo, sem componentes materiais (Constituição).']]},
+  fogo:{nome:'Genasi do Fogo',asi:{INT:1},visao:18,hab:'CON',magias:{0:['Criar Chamas'],1:['Mãos Flamejantes']},traits:[['Visão no Escuro','Enxerga na penumbra a 18 m como luz plena, e no escuro como penumbra (em tons de vermelho).'],['Resistência ao Fogo','Resistência a dano de fogo.'],['Alcançar as Chamas','Conhece o truque Criar Chamas. A partir do 3º nível, conjura Mãos Flamejantes (1º nível) 1 vez por descanso longo (Constituição).']]},
+  agua:{nome:'Genasi da Água',asi:{SAB:1},hab:'CON',magias:{0:['Moldar Água'],2:['Criar ou Destruir Água']},traits:[['Resistência a Ácido','Resistência a dano de ácido.'],['Anfíbio','Respira ar e água.'],['Nadador','Deslocamento de natação de 9 m.'],['Chamado das Ondas','Conhece o truque Moldar Água. A partir do 3º nível, conjura Criar ou Destruir Água como magia de 2º nível 1 vez por descanso longo (Constituição).']]}
+ }};
+RESUMO_RACA.genasi={tag:'Poder dos elementos',t:'Filhos de gênios e mortais, com o sangue de um elemento: ar, terra, fogo ou água. Muito resistentes (+2 em Constituição) e com uma magia elemental. Raça de outro livro (Elemental Evil), liberada pelo Mestre.'};
+MAG_DESC['Moldar Água']=['Transmutação','1 ação','9 m','Instantânea ou 1 hora','Controla um cubo de água de 1,5 m: move, muda a cor, cria formas simples ou congela (se não houver criaturas dentro).'];
+IMG.racas.genasi='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSIxMDAiIHI9IjkyIiBmaWxsPSIjMmEyMjFiIiBzdHJva2U9IiNlMGE4NGEiIHN0cm9rZS13aWR0aD0iNCIvPgo8cGF0aCBkPSJNMTAwIDIyIEwxMTggNjAgTDEwMCA1MiBMODIgNjBaIiBmaWxsPSIjZThmMmZmIi8+PHBhdGggZD0iTTYwIDU0YzIwLTEwIDUwLTggNjAgNE01NCA3MGMyNi04IDU4LTYgNzYgNiIgc3Ryb2tlPSIjYmZlM2ZmIiBzdHJva2Utd2lkdGg9IjYiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8cGF0aCBkPSJNMTQ1IDg1YzE4IDE4IDIwIDQ1IDAgNjBjLTEwLTE0LTEwLTI4IDAtMzBjLTQgMTQgNiAyMCA2IDIwYzgtMTQgNC0zMi02LTUweiIgZmlsbD0iI2ZmN2EyZSIvPjxwYXRoIGQ9Ik0xNTAgMTEyYzYgOCA2IDE4IDAgMjRjLTQtNi00LTE0IDAtMjR6IiBmaWxsPSIjZmZkMjNmIi8+CjxwYXRoIGQ9Ik01NSAxMDBjLTE0IDIwLTIwIDM0LTIwIDQ0YTIwIDIwIDAgMCAwIDQwIDBjMC0xMC02LTI0LTIwLTQ0eiIgZmlsbD0iIzNmYTlmNSIvPgo8cGF0aCBkPSJNNzAgMTUwIEwxMDAgMTIwIEwxMzAgMTUwIEwxMjAgMTc4IEw4MCAxNzhaIiBmaWxsPSIjOGI2YjQ1IiBzdHJva2U9IiM1YzQ2MzAiIHN0cm9rZS13aWR0aD0iMyIvPjxwYXRoIGQ9Ik0xMDAgMTIwIEwxMDAgMTc4IE04NSAxNTAgTDExNSAxNTAiIHN0cm9rZT0iIzVjNDYzMCIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMCIgcj0iMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2UwYTg0YSIgc3Ryb2tlLXdpZHRoPSIzIi8+PC9zdmc+';
+
 // ===== ESTADO =====
 const NIVEL = 3, PROF = 2;
 const VERS = {'Bordão':'1d8','Lança':'1d8','Espada Longa':'1d10','Machado de Batalha':'1d10','Martelo de Guerra':'1d10','Tridente':'1d8'};
@@ -1273,6 +1286,7 @@ function listaMagiasFinal(R){
   [1,2].forEach(l=>{ const arr=l===1?l1:l2;
     (sempre[l]||[]).forEach(n=>{ if(!arr.some(x=>x.n===n)) arr.push({n,prep:true}); });
     if(l===1) rac.forEach(n=>arr.push({n:n+' (racial)',prep:true}));
+    if(l===2) ((r&&r.magias[2])||[]).forEach(n=>arr.push({n:n+' (racial)',prep:true}));
     if(l===1&&talObj()&&talObj().magia&&S.racaEsc.talMag) arr.push({n:S.racaEsc.talMag+' (talento)',prep:true});
     if(!ci) return;
     if(ci.tipo==='prepared'||ci.tipo==='paladin') S.preparadas.filter(n=>listaMagias(l).includes(n)&&!arr.some(x=>x.n===n)).forEach(n=>arr.push({n,prep:true}));
@@ -1446,7 +1460,7 @@ function etapas(){
 function stepPersonagem(){ return `<h2>Quem é o seu personagem?</h2><p class="sub">Todos os personagens desta aventura começam no <b>nível 3</b>.</p>`+txt('nome','Nome do personagem','ex.: Thorin Escudo-de-Carvalho')+txt('jogador','Seu nome (jogador)','')+field('Tendência',optSel('tendencia',TENDENCIAS,S.tendencia),S.tendencia?esc(TEND_DESC[S.tendencia]||''):'Opcional. Em dúvida, Neutro e Bom serve para quase todo mundo.',HELP.tendencia)+`<div class="row2">${txt('idade','Idade','')}${txt('altura','Altura','')}</div><div class="row2">${txt('peso','Peso','')}${txt('olhos','Olhos','')}</div><div class="row2">${txt('pele','Pele','')}${txt('cabelo','Cabelo','')}</div>`; }
 function stepRaca(){
   let h=`<h2>Raça</h2><p class="sub">Dá bônus de atributo, deslocamento e habilidades especiais.</p>`;
-  const ordem=['anao','elfo','halfling','humano','humanovar','draconato','gnomo','meioelfo','meiorc','tiefling'];
+  const ordem=['anao','elfo','halfling','humano','humanovar','draconato','gnomo','meioelfo','meiorc','tiefling','genasi'];
   h+=grid('raca',ordem.map(k=>({k,nome:RACAS[k].nome,img:IMG.racas[k],tag:RESUMO_RACA[k].tag})),S.raca,'raca');
   const base=RACAS[S.raca]; if(!base) return h;
   h+=`<div class="resumo"><img src="${IMG.racas[S.raca]}" alt=""><div><b>${esc(base.nome)}</b><div class="tg">${esc(RESUMO_RACA[S.raca].tag)}</div><p>${esc(RESUMO_RACA[S.raca].t)}</p></div></div>`;
@@ -1523,7 +1537,7 @@ function spellCards(path,groups,n,label,hint,help,blocked){
 function magiaLista(nomes){ return nomes.map(nm=>`<div class="trait"><b>${esc(nm)}</b>${MAG_DESC[nm]?`<div class="eqd2">${esc(MAG_DESC[nm][0])} · ${esc(MAG_DESC[nm][1])} · ${esc(MAG_DESC[nm][2])} · ${esc(MAG_DESC[nm][3])}<br>${esc(MAG_DESC[nm][4])}</div>`:''}</div>`).join(''); }
 function stepMagias(){
   const R=calcular(); const ci=R.ci; let h=`<h2>Magias</h2>`; const lim=R.lim;
-  if(!ci){ h+=`<p class="sub">Sua raça concede magias; elas entram na ficha automaticamente.</p>`; const r=racaObj(); const nm=[...(r.magias[0]||[]),...(r.magias[1]||[])]; if(nm.length) h+=magiaLista(nm); return h; }
+  if(!ci){ h+=`<p class="sub">Sua raça concede magias; elas entram na ficha automaticamente.</p>`; const r=racaObj(); const nm=[...(r.magias[0]||[]),...(r.magias[1]||[]),...(r.magias[2]||[])]; if(nm.length) h+=magiaLista(nm); return h; }
   h+=`<p class="sub">Habilidade de conjuração: <b>${AB_NOME[ci.hab]}</b> · CD ${R.cd||'—'} · espaços ${qb('esp')}: ${ci.slots[0]?ci.slots[0]+' de 1º nível':''}${ci.slots[0]&&ci.slots[1]?' e ':''}${ci.slots[1]?ci.slots[1]+' de 2º nível':''}</p>${qt('esp',HELP.espacos+' CD é a dificuldade para resistirem às suas magias; o bônus de ataque vale para magias que exigem acertar.')}`;
   if(ci.nota) h+=`<div class="card">${esc(ci.nota)}</div>`;
   const fixed=new Set([...truquesExtras().map(t=>t.n),...lim.fixCant]);
